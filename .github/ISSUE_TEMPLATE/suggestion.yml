@@ -1,0 +1,15 @@
+name: Suggest something
+description: An idea for Loos
+labels: [suggestion]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The problem is more use to us than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Loos to do?

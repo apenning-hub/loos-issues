@@ -1,0 +1,46 @@
+name: Something's wrong
+description: Loos didn't do what it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This is public, so please leave out anything private. Check your screenshots, too.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead? Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      placeholder: |
+        1. Click the Loos square
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Which version of Loos?
+      description: It's in Loos's Settings, under About.
+      placeholder: 1.3.4
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Which version of macOS?
+      description: Apple menu › About This Mac.
+      placeholder: "27.0"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Which Mac, and how many displays?
+      placeholder: MacBook Pro with a notch, and one other display
+  - type: input
+    id: app
+    attributes:
+      label: Is it about one app's icon? Which?
