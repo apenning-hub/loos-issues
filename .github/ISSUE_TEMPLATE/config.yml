@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: A new feature
+    url: https://loos.apenning.is
+    about: Thanks, but no. Loos hides icons, and that's the only feature it's getting.
   - name: Payments, or anything private
     url: https://loos.apenning.is/terms/
-    about: Please email me@apenning.is. Everything here is public.
-  - name: Common questions
-    url: https://loos.apenning.is
-    about: At the bottom of the page. Icons that won't hide or don't update, and other Macs.
+    about: Please email me@apenning.is instead. Everything here is public.

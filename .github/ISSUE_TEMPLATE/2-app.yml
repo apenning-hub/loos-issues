@@ -1,0 +1,58 @@
+name: An app's icon is acting funny
+description: Loos works, except with one particular app
+labels: [app, triage]
+title: "[name of the app]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We can't own every app with a menu bar icon, so tell us about the ones we don't use.
+
+        Everything here is public, so leave out anything private, and check your screenshots too: a menu bar can give a lot away.
+  - type: input
+    id: app
+    attributes:
+      label: Which app, and which version of it?
+      placeholder: Little Snitch 6.2
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Where can we get it?
+      description: A link to its website or the App Store.
+  - type: dropdown
+    id: funny
+    attributes:
+      label: What's it doing?
+      multiple: true
+      options:
+        - It won't hide
+        - It won't show
+        - Its picture is wrong, blank or out of date
+        - Clicking it does nothing, or the wrong thing
+        - It won't stay where it's put
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Anything else?
+      description: Screenshots help.
+  - type: input
+    id: version
+    attributes:
+      label: Which version of Loos?
+      description: It's in Loos's Settings, under About.
+      placeholder: 1.3.4
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Which version of macOS?
+      description: Apple menu › About This Mac.
+      placeholder: "27.0"
+    validations:
+      required: true

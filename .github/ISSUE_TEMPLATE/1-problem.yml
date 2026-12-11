@@ -1,10 +1,13 @@
-name: Something's wrong
-description: Loos didn't do what it should
-labels: [bug]
+name: Something's broken
+description: Loos didn't hide an icon, show an icon, or otherwise do its one job
+labels: [bug, triage]
 body:
   - type: markdown
     attributes:
-      value: This is public, so please leave out anything private. Check your screenshots, too.
+      value: |
+        **This is for bugs, not feature requests.** Loos hides menu bar icons. Features aren't for this app.
+
+        Everything here is public, so leave out anything private, and check your screenshots too: a menu bar can give a lot away.
   - type: textarea
     id: what
     attributes:
@@ -40,7 +43,3 @@ body:
     attributes:
       label: Which Mac, and how many displays?
       placeholder: MacBook Pro with a notch, and one other display
-  - type: input
-    id: app
-    attributes:
-      label: Is it about one app's icon? Which?
